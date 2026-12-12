@@ -24,7 +24,7 @@ jobs:
           - { cp: "cp314",  rel: "3.14" }
 
     steps:
-      - uses: actions/checkout@v4.1.1
+      - uses: actions/checkout@v7
 
       # Used to host cibuildwheel
       - uses: actions/setup-python@v5

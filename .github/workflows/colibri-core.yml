@@ -37,7 +37,7 @@ jobs:
         compiler: [g++ -std=c++17, clang++ -std=c++17]
 
     steps:
-      - uses: actions/checkout@v4.1.1
+      - uses: actions/checkout@v7
       - uses: LanguageMachines/ticcactions/cpp-build-env@v1
       - uses: LanguageMachines/ticcactions/cpp-dependencies@v1
 #      - uses: LanguageMachines/ticcactions/setup-cppcheck@v1

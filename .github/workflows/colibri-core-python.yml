@@ -38,7 +38,7 @@ jobs:
         compiler: [g++]
 
     steps:
-      - uses: actions/checkout@v4.1.1
+      - uses: actions/checkout@v7
       - name: Install Build Environment
         run: |
              if [ "$RUNNER_OS" == "Linux" ]; then
